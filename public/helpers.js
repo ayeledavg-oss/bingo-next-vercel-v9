@@ -1,0 +1,1 @@
+export function checkBingo() { return true }
